@@ -1,0 +1,11 @@
+# Fichiers gardés dans le dépôt mais jamais publiés sur la boutique
+.git
+.github
+.assetsignore
+*.md
+catalogue.json
+assets/covers
+assets/reference
+assets/collection/*.png
+extraits/*.pdf
+!extraits/prier-pour-sa-famille.pdf
