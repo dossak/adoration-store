@@ -9,3 +9,7 @@ assets/reference
 assets/collection/*.png
 extraits/*.pdf
 !extraits/prier-pour-sa-famille.pdf
+node_modules
+package.json
+package-lock.json
+.wrangler
